@@ -1,0 +1,46 @@
+# Dépendances principales pour le backend Django e-commerce
+# Backend Django REST Framework pour API
+Django==5.2.5
+djangorestframework==3.16.1
+django-cors-headers==4.7.0
+
+# Gestion des images et fichiers média
+Pillow==11.3.0
+
+# Base de données (SQLite par défaut, PostgreSQL recommandé pour la production)
+# psycopg2-binary==2.9.9  # Décommentez pour PostgreSQL
+
+# Authentification et sécurité
+django-allauth==0.60.1  # Authentification avancée
+djangorestframework-simplejwt==5.3.0  # JWT tokens
+
+# Validation et sérialisation
+drf-yasg==1.21.7  # Documentation API automatique
+django-filter==23.5  # Filtrage avancé des requêtes
+
+# Cache et performance
+redis==5.0.1  # Cache Redis
+django-redis==5.4.0  # Intégration Django-Redis
+
+# Environnement et configuration
+python-decouple==3.8  # Gestion des variables d'environnement
+django-environ==0.11.2  # Configuration par environnement
+
+# Tests et qualité du code
+pytest==7.4.3
+pytest-django==4.7.0
+black==23.11.0  # Formatage du code
+flake8==6.1.0  # Linting
+
+# Production et déploiement
+gunicorn==21.2.0  # Serveur WSGI
+whitenoise==6.6.0  # Gestion des fichiers statiques
+
+# Utilitaires
+python-dateutil==2.8.2
+requests==2.31.0
+
+# Dépendances système (installer séparément si nécessaire)
+# asgiref==3.9.1
+# sqlparse==0.5.3
+# tzdata==2025.2
